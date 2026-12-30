@@ -43,3 +43,5 @@ form button, #posts > button { font: inherit; color: var(--vscode-button-foregro
                                border: 0; border-radius: 4px; padding: 6px 14px; cursor: pointer; }
 form button[type="button"] { color: var(--vscode-button-secondaryForeground); background: var(--vscode-button-secondaryBackground); }
 #msg, #as { color: var(--vscode-descriptionForeground); font-size: .9em; }
+.disclaimer { flex: none; padding: 5px 20px; font-size: 11px; line-height: 1.35; color: var(--vscode-descriptionForeground);
+              border-top: 1px solid var(--vscode-panel-border); }

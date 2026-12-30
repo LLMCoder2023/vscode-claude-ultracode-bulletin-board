@@ -89,6 +89,7 @@ async function open(context) {
     <textarea id="body" placeholder="Write a post. Lead with the point." aria-label="Post text"></textarea>
     <div class="row"><button>Post</button><button type="button" id="openFile">Open thread file</button><span id="msg"></span></div>
   </form>
+  <footer class="disclaimer">Provided "as is", without warranty. Follow your own and your organization's security best practices; PotterMakes is not responsible for any issues or damages from use.</footer>
 </main>
 <script nonce="${nonce}" src="${uri('main.js')}"></script></body></html>`;
 

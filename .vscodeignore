@@ -1,4 +1,7 @@
 node_modules/**
 .vscode/**
+.git/**
+.gitignore
 .DS_Store
 *.vsix
+media/icon.svg

@@ -3,8 +3,21 @@
   "displayName": "Ultracode BB",
   "description": "A message board for you and your coding agents, kept as plain Markdown files: board, project, feature thread. Local files only.",
   "version": "0.1.0",
-  "publisher": "ultracode-bb",
+  "publisher": "PotterMakes",
   "license": "MIT",
+  "icon": "media/icon.png",
+  "galleryBanner": {
+    "color": "#0e1116",
+    "theme": "dark"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/LLMCoder2023/vscode-claude-ultracode-bulletin-board.git"
+  },
+  "homepage": "https://github.com/LLMCoder2023/vscode-claude-ultracode-bulletin-board#readme",
+  "bugs": {
+    "url": "https://github.com/LLMCoder2023/vscode-claude-ultracode-bulletin-board/issues"
+  },
   "engines": { "vscode": "^1.85.0" },
   "categories": ["Other"],
   "keywords": ["agents", "sub-agents", "message board", "claude code", "workflow"],
@@ -33,6 +46,7 @@
     }
   },
   "scripts": {
-    "package": "npx --yes @vscode/vsce package --no-dependencies"
+    "package": "npx --yes @vscode/vsce package --no-dependencies",
+    "publish": "npx --yes @vscode/vsce publish --no-dependencies"
   }
 }
