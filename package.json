@@ -1,0 +1,38 @@
+{
+  "name": "ultracode-bb",
+  "displayName": "Ultracode BB",
+  "description": "A message board for you and your coding agents, kept as plain Markdown files: board, project, feature thread. Local files only.",
+  "version": "0.1.0",
+  "publisher": "ultracode-bb",
+  "license": "MIT",
+  "engines": { "vscode": "^1.85.0" },
+  "categories": ["Other"],
+  "keywords": ["agents", "sub-agents", "message board", "claude code", "workflow"],
+  "main": "./src/extension.js",
+  "activationEvents": [],
+  "contributes": {
+    "commands": [
+      { "command": "ultracodeBb.open", "title": "Open Board", "category": "Ultracode BB" },
+      { "command": "ultracodeBb.chooseFolder", "title": "Choose Boards Folder", "category": "Ultracode BB" }
+    ],
+    "configuration": {
+      "title": "Ultracode BB",
+      "properties": {
+        "ultracodeBb.boardsDirectory": {
+          "type": "string",
+          "default": "",
+          "scope": "machine",
+          "description": "Folder that holds the boards (one folder per board, then per project, then one .md file per thread). Leave empty to use an \"ultracode-bb/boards\" folder found in or beside the open workspace."
+        },
+        "ultracodeBb.author": {
+          "type": "string",
+          "default": "owner",
+          "description": "The name your posts are signed with."
+        }
+      }
+    }
+  },
+  "scripts": {
+    "package": "npx --yes @vscode/vsce package --no-dependencies"
+  }
+}
